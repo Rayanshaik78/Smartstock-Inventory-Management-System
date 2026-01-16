@@ -1,0 +1,96 @@
+# ========== NEVER COMMIT THESE FILES ==========
+
+# ========== SENSITIVE FILES - CRITICAL! ==========
+# Environment variables with passwords
+.env
+.env.*
+!.env.example
+server/.env
+client/.env
+*.env
+.env.backup
+
+# ========== DEPENDENCIES ==========
+node_modules/
+client/node_modules/
+server/node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ========== LOGS ==========
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+logs/
+*.log.*
+
+# ========== DATABASE ==========
+*.sql
+database/backup/
+*.db
+*.sqlite
+*.sqlite3
+
+# ========== OS FILES ==========
+.DS_Store
+.DS_Store?
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# ========== IDE / EDITORS ==========
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-workspace
+.sublime-project
+*.sublime-*
+
+# ========== BUILD FILES ==========
+dist/
+build/
+*.tgz
+out/
+.next/
+.cache/
+
+# ========== TEMPORARY FILES ==========
+*.tmp
+*.temp
+.temp/
+.tmp/
+
+# ========== TEST COVERAGE ==========
+coverage/
+.nyc_output/
+*.lcov
+
+# ========== MISC ==========
+.git/
+.gitignore~
+*.bak
+*.backup
+.eslintcache
+
+
+# Python virtual environment
+server/venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# React build (if built from client)
+client/dist/
+
+# Old Node backend (not used anymore)
+server/index.js
